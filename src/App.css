@@ -1,0 +1,80 @@
+html, body, #root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #e6eef5;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* COMPONENTE UNO */
+.componente-uno {
+  background: #9db6cc;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* COMPONENTE DOS */
+.componente-dos {
+  background: #7fa3c2;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  flex: 1; /* ocupa el espacio restante */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* CONTENEDOR DE CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+/* CARD */
+.card {
+  flex: 1 1 220px;
+  max-width: 280px;
+  min-height: 260px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* PARTE SUPERIOR */
+.card-top {
+  background: #c6d3df;
+  padding: 40px 10px;
+  text-align: center;
+  flex: 1; /* crece proporcionalmente */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PARTE INFERIOR */
+.card-bottom {
+  background: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
